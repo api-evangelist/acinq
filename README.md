@@ -107,6 +107,12 @@ Published request limits.
 
 - [Acinq Rate Limits](https://apis.io/rate-limits/acinq/acinq-rate-limits/)
 
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Acinq Finops](https://apis.io/finops/acinq/acinq-finops/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
@@ -125,18 +131,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 46.8** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 47.2** — developing · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
 | Contract quality | 39.0 |
 | Contract governance | 18.2 |
-| Operational transparency | 36.8 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 76.2 |
-| Access clarity | 31.6 |
+| Access clarity | 34.0 |
 
-**Agent readiness 25.2** — agent-aware
+**Agent readiness 24.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -161,6 +167,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
 **Regulatory alignment 27.7** — Payments
 
